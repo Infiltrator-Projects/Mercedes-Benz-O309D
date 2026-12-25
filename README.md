@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz O 309 D](previewimage.png)
 
+## History
+
+In 1967 Mercedes-Benz introduced a new range of large vans at its Düsseldorf plant. Operators soon called them the *Düsseldorfer*, after the city that built them. The range included the diesel L 406 D and petrol L 408, along with a passenger version carrying the Mercedes-Benz bus prefix **O 309**. The family later became known as the T2.
+
+The earliest O 309 D used the OM 621, a two-litre, four-cylinder diesel also familiar to Mercedes-Benz passenger car owners. Its modest 40 kW output gives a sense of the work expected of these first minibuses. Short local journeys and lightly patronised rural services placed quite different demands on an operator from a full day of motorway running.
+
+The compact bonnet and tall van body gave passengers an enclosed saloon within a relatively small footprint. The 1968–1969 vehicle here represents that first generation of the diesel Düsseldorfer.
+
 ## Installation
 
 1. [Download 900000309.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O309D/raw/refs/heads/main/production/900000309.zip).
