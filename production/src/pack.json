@@ -1,0 +1,51 @@
+{
+  "pack": "O309D",
+  "id": "900000309",
+  "repo": "Mercedes-Benz-O309D",
+  "vehicles": {
+    "bm309_o309d_minibus": {
+      "name": "Mercedes-Benz O 309 D (309) - Minibus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 100",
+        "$NAME_STR \"Mercedes-Benz O 309 D (309) - Minibus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 85",
+        "$MOVEMENT_POWER_KW 40",
+        "$MOVEMENT_EMPTY_WEIGHT 3.5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 22",
+        "$AVAILABLE 1968 1969",
+        "$COUNTRY 39005",
+        "$LODDISTANCE2 300",
+        "$LOD2 lod2.nmf"
+      ],
+      "count": 13,
+      "speed": 85.0,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  "tags": [
+    "0"
+  ],
+  "title": "Mercedes-Benz O 309 D",
+  "note": "The minibus uses a short sloping nose, wide screen, side entry, a painted belt, individual passenger windows and a full-width rear step. A third mesh reduces distant detail.",
+  "gears": 5,
+  "rpm": 27
+}
