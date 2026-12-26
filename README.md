@@ -14,8 +14,8 @@ The compact bonnet and tall van body gave passengers an enclosed saloon within a
 
 ## Installation
 
-1. [Download 900000309.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O309D/raw/refs/heads/main/production/900000309.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000309.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O309D/raw/refs/heads/main/production/900000309.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000309/workshopconfig.ini`.
 
 ## Vehicles

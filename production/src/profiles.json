@@ -1,0 +1,33 @@
+{
+  "kind": "bus",
+  "map": {
+    "bm309_o309d_minibus": "o309"
+  },
+  "profiles": {
+    "o309": {
+      "side": [
+        76,
+        68,
+        69,
+        65,
+        70,
+        57,
+        75,
+        54,
+        81,
+        40,
+        88,
+        36,
+        160,
+        36,
+        167,
+        40,
+        170,
+        65
+      ],
+      "references": [
+        "https://3dmodels.org/3d-models/mercedes-benz-o-309-1979/"
+      ]
+    }
+  }
+}
